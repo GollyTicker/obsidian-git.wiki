@@ -5,7 +5,7 @@ Even though this plugin itself is desktop platform independent, it still needs a
 ### Git installation
 Make sure you have `3rd-party software` access enabled.
 
-![[obsidian-git wiki/assets/windows-installation.png]]
+[[https://github.com/denolehov/obsidian-git/blob/master/windows-installation.png]]
 
 **For additional advice on using Obsidian Git for the tech unfamiliar take a look at `foreveryone#6438`'s great [tutorial](https://github.com/gitobsidiantutorial/obsidian-git-tut-windows/blob/main/README.md)**
 

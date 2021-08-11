@@ -1,14 +1,14 @@
-# Obsidian-Git documentation
+# Obsidian-Git Documentation
 - [[Installation]]
 - [[Common issues]]
 - [[Tips and Tricks]]
 
 ## Requirements
-- initialized git repository
-- credentials are set up
-- remote repository
-- upstream/tracking branch (run `git push`. Git should prompt you a command)
-- at least one pushed commit
+- Initialized git repository
+- Credentials are set up
+- Remote repository
+- Upstream/tracking branch (run `git push`. Git should prompt you a command)
+- At least one pushed commit
 
 [How to create a local repo and push it to GitHub](https://docs.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line)
 
