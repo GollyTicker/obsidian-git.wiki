@@ -1,5 +1,18 @@
 # Installation
-Even though this plugin itself is desktop platform independent, it still needs a proper installation of Git. This is coverd by the next sections.
+Even though this plugin itself is desktop platform independent, some false installation of Obsidian or Git breaks the plugin. 
+
+## Plugin installation
+
+### From within Obsidian
+Go to "Settings" -> "Community plugins" -> "Browse", search for "Obsidian Git", install and enable.
+
+### Manual
+1. Download `obsidian-git-<latest-version>.zip` from the [latest release](https://github.com/denolehov/obsidian-git/releases/latest)
+2. Unpack the zip in `<vault>/.obsidian/plugins/obsidian-git`
+3. Reload Obsidian (CTRL + R)
+4. Go to settings and disable safe mode
+5. Enable `Obsidian Git`
+
 
 ## Windows
 ### Git installation
