@@ -4,13 +4,8 @@
 - [[Tips and Tricks]]
 
 ## Requirements
-- Initialized git repository
 - Credentials are set up
 - Remote repository
-- Upstream/tracking branch (run `git push`. Git should prompt you a command)
-- At least one pushed commit
-
-[How to create a local repo and push it to GitHub](https://docs.github.com/en/github/importing-your-projects-to-github/adding-an-existing-project-to-github-using-the-command-line)
 
 ## SSH-Authentication
 > This is a typical example of a trade-off between security and convenience. [...] The most appropriate solution depends on the usage scenario and desired level of security.
