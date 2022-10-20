@@ -6,7 +6,7 @@ To exclude cache files from the repository, create `.gitignore` file in the root
 .obsidian/
 
 # OR only to exclude workspace cache
-.obsidian/workspace
+.obsidian/workspace.json
 
 # Add below lines to exclude OS settings and caches
 .trash/
