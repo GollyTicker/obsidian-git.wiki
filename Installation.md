@@ -31,8 +31,8 @@ The instructions assume you are using GitHub, but can be extrapolated to other p
 8. Under the "Authentication/Commit Author" section, fill in the username on your git server and your password/personal access token. 
 9. Leave the relative path setting empty (for advanced users only).
 10. Exit plugin settings, open command palette, choose "Obsidian Git: Clone existing remote repo".
-11. Fill in repo URL in the text field and press the repo URL button below it.
-12. Follow instructions to determine the folder to place repo in and whether an .obsidian directory already exits.
+11. Fill in repo URL in the text field and press the repo URL button below it. The repo URL is NOT the URL in the browser. You have to append `.git`.
+12. Follow instructions to determine the folder to place repo in and whether an `.obsidian` directory already exits.
 13. Clone should start. Popup notifications (if not disabled) will display the progress. Do not exit until a popup appears requesting that you "Restart Obsidian".
 
 #### New Repo
@@ -46,7 +46,7 @@ Make sure you have `3rd-party software` access enabled.
 
 [[https://github.com/denolehov/obsidian-git/blob/master/windows-installation.png]]
 
-**For additional advice on using Obsidian Git for the tech unfamiliar take a look at `foreveryone#6438`'s great [tutorial](https://github.com/gitobsidiantutorial/obsidian-git-tut-windows/blob/main/README.md)**
+**For additional advice on using Obsidian Git for the tech unfamiliar, take a look at `foreveryone#6438`'s great [tutorial](https://github.com/gitobsidiantutorial/obsidian-git-tut-windows/blob/main/README.md)**
 
 ## Linux
 ### Obsidian installation
@@ -55,9 +55,9 @@ Known **supported** package managers:
 - AppImage
 
 Known **not supported** package managers
-- Snap (Snap puts Obsidian in kind of a sandbox, so that Obsidian can't access Git)
+- Snap (Snap puts Obsidian in a kind of sandbox, so that Obsidian can't access Git)
 
-If you installed Obsidian a while ago via **Flatpak** and it doesn't work please run the following snippet.
+If you installed Obsidian a while ago via **Flatpak**, and it doesn't work, please run the following snippet.
 
 ```
 $ flatpak update md.obsidian.Obsidian
